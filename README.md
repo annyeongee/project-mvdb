@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/dkssud-dus/webDesign-MVDB/blob/main/README_en.md) | [한국어](https://github.com/dkssud-dus/webDesign-MVDB/blob/main/README.md) | [日本語](https://github.com/dkssud-dus/webDesign-MVDB/blob/main/README_ja.md)
+[English](https://github.com/annyeongee/project-mvdb/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/project-mvdb/blob/main/README.md) | [日本語](https://github.com/annyeongee/project-mvdb/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -15,8 +15,8 @@
 
 ## Link
 - 바로가기 (Web-site): https://thunderous-gelato-2c1546.netlify.app/
-- 기획서 (Figma Slide): https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ/-webRedesign--MVDB--Project-Brief-?node-id=1-133&t=yVlVom8J0DNrlHgQ-1
-- 디자인 시안 (Figma): https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/-webRedesign--MVDB--Design-Brief-?node-id=0-1&t=AbkKA7D8J3RTQ5Z7-1
+- 기획서 (Figma Slide): https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ
+- 디자인 시안 (Figma): https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1
 
 <br/>
 
@@ -276,7 +276,7 @@
 <br/>
 
 ## Contact
-- GitHub: https://github.com/dkssud-dus
+- GitHub: https://github.com/annyeongee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 
